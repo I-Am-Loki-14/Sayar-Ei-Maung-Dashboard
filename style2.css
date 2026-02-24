@@ -1,0 +1,16 @@
+a {
+  display: inline-block;
+  padding: 10px 20px;
+  color: #ffff;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.first {
+  background: blue;
+}
+.second {
+  background: green;
+}
+body {
+  padding: 2rem;
+}
